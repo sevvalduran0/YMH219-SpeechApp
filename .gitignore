@@ -1,0 +1,12 @@
+# Derleme klasorleri
+bin/
+obj/
+
+# Visual Studio / editor dosyalari
+.vs/
+.vscode/
+*.user
+*.suo
+
+# macOS
+.DS_Store
