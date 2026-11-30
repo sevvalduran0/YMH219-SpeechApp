@@ -50,8 +50,9 @@ Servis sınıfları arayüz kontrollerini bilmez; arayüz bu sınıfların olayl
 
 ## Ekran Görüntüleri
 <!-- Windows'ta alınan en az 2 görüntüyü screenshots/ klasörüne koyup aşağıya ekleyin -->
-![Metin okutma](screenshots/okuma.png)
-![Konuşmayı metne çevirme](screenshots/dinleme.png)
+<img width="763" height="692" alt="speech2" src="https://github.com/user-attachments/assets/f9e608df-3ca7-4350-99d9-7fe6dff58609" />
+<img width="756" height="341" alt="speech" src="https://github.com/user-attachments/assets/6d2b756a-17b3-484a-8b86-e8274c8685db" />
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Yalnızca Windows'ta çalışır (System.Speech Windows'a özgüdür).
